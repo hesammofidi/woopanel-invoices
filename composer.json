@@ -1,0 +1,9 @@
+{
+    "name": "myutilities/woopanel-invoices",
+    "description": "Invoice printing and Persian PDF for WooCommerce",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": "^8.2",
+        "mpdf/mpdf": "8.3.2"
+    }
+}

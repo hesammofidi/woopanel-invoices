@@ -1,0 +1,9 @@
+section { direction: rtl; font-family: vazir; font-size: 9pt; }
+.invoice-brand { text-align: center; padding-bottom: 3mm; }
+.invoice-brand-title { font-weight: bold; font-size: 18pt; }
+.invoice-brand-subtitle { font-size: 8pt; }
+.invoice-sender { padding-bottom: 2mm; }
+.invoice-grid { border-collapse: collapse; width: 100%; }
+.invoice-grid th, .invoice-grid td { border: 0.2mm solid #333; padding: 1.5mm; text-align: right; }
+.invoice-strong { font-weight: bold; }
+.invoice-small, .invoice-items-many { font-size: 8pt; }

@@ -1,0 +1,5 @@
+/vendor/
+/pdf-vendor/
+/release/
+/.env
+/wp-config.php
